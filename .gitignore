@@ -1,0 +1,3 @@
+tests/**/*.exe
+dist/*-ui-render.png
+dist/*-ui-check.png
